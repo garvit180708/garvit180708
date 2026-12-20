@@ -10,8 +10,7 @@
 
 ## 🚀 What I'm building
 - **Dropwala**: scheduled parcel-receiving service for Indian societies
-- **90minoftikitaka**: a football-tech web platform
-- **Garvit**: a personal Jarvis-style voice assistant
+- **Re-watched**
 
 ## 🛠️ Tech
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
