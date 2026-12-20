@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="100%">
+  <style>
+    .swing { transform-origin: 400px 0px; animation: swing 3s ease-in-out infinite alternate; }
+    @keyframes swing { from { transform: rotate(-12deg); } to { transform: rotate(12deg); } }
+    .shot { stroke-dasharray: 320; stroke-dashoffset: 320; opacity: 0; }
+    .s1 { animation: shoot 4s ease-out infinite; }
+    .s2 { animation: shoot 4s ease-out infinite 2s; }
+    @keyframes shoot {
+      0%   { stroke-dashoffset: 320; opacity: 1; }
+      30%  { stroke-dashoffset: 0;   opacity: 1; }
+      70%  { stroke-dashoffset: 0;   opacity: 1; }
+      100% { stroke-dashoffset: 0;   opacity: 0; }
+    }
+    .leg { animation: wiggle 0.6s ease-in-out infinite alternate; transform-origin: 400px 122px; }
+    @keyframes wiggle { from { transform: rotate(-2deg); } to { transform: rotate(2deg); } }
+    .glow { animation: pulse 2s ease-in-out infinite alternate; }
+    @keyframes pulse { from { opacity: .5; } to { opacity: 1; } }
+  </style>
+
+  <rect width="800" height="240" fill="#0d1117"/>
+
+  <defs>
+    <g id="web" fill="none" stroke="#8b949e" stroke-width="1" opacity=".55">
+      <path d="M0 0L140 0M0 0L127 59M0 0L99 99M0 0L59 127M0 0L0 140"/>
+      <path d="M60 0L54 25L42 42L25 54L0 60"/>
+      <path d="M110 0L100 46L78 78L46 100L0 110"/>
+    </g>
+  </defs>
+  <use href="#web"/>
+  <use href="#web" transform="translate(800 0) scale(-1 1)"/>
+
+  <g class="swing">
+    <line x1="400" y1="0" x2="400" y2="98" stroke="#c9d1d9" stroke-width="1.5"/>
+
+    <path class="shot s1" d="M400 142 Q520 90 690 160" fill="none" stroke="#e6edf3" stroke-width="2"/>
+    <path class="shot s2" d="M400 142 Q280 90 110 160" fill="none" stroke="#e6edf3" stroke-width="2"/>
+
+    <g class="leg" stroke="#e62429" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M392 118 L365 100 L345 125"/>
+      <path d="M392 124 L360 118 L338 145"/>
+      <path d="M393 130 L362 138 L345 165"/>
+      <path d="M395 136 L372 152 L360 178"/>
+      <path d="M408 118 L435 100 L455 125"/>
+      <path d="M408 124 L440 118 L462 145"/>
+      <path d="M407 130 L438 138 L455 165"/>
+      <path d="M405 136 L428 152 L440 178"/>
+    </g>
+
+    <ellipse cx="400" cy="112" rx="17" ry="22" fill="#1b4f9c"/>
+    <path class="glow" d="M394 104 L406 104 L400 114 L406 124 L394 124 L400 114 Z" fill="#e62429"/>
+    <circle cx="400" cy="142" r="11" fill="#e62429"/>
+    <circle cx="395" cy="145" r="3" fill="#fff"/>
+    <circle cx="405" cy="145" r="3" fill="#fff"/>
+  </g>
+
+  <text x="400" y="222" text-anchor="middle" fill="#e6edf3" font-family="monospace" font-size="18">hanging around, building things</text>
+</svg>
